@@ -1,0 +1,18 @@
+{
+  "title": "CFB PLAYOFF BRACKET",
+  "downloadPrefix": "exciting-mics-bracket",
+  "teams": [
+    { "seed": 1, "name": "Georgia" },
+    { "seed": 2, "name": "Utah" },
+    { "seed": 3, "name": "Notre Dame" },
+    { "seed": 4, "name": "Wake Forest" },
+    { "seed": 5, "name": "Texas" },
+    { "seed": 6, "name": "Tennessee" },
+    { "seed": 7, "name": "Miami" },
+    { "seed": 8, "name": "BYU" },
+    { "seed": 9, "name": "Indiana" },
+    { "seed": 10, "name": "Texas Tech" },
+    { "seed": 11, "name": "Iowa" },
+    { "seed": 12, "name": "Boise State" }
+  ]
+}
